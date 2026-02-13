@@ -1,0 +1,114 @@
+/* Contact section – dark theme, LET'S MAKE IT HAPPEN heading */
+.contact {
+  padding: 1.5rem 0 3rem;
+  scroll-margin-top: 5rem;
+}
+
+.contact-inner {
+  max-width: 600px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+@media (min-width: 1024px) {
+  .contact-inner {
+    max-width: 640px;
+    padding: 0 1.5rem;
+  }
+}
+
+.contact-heading {
+  margin: 0 0 2.5rem;
+  font-size: clamp(3rem, 8vw, 4.5rem);
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.9);
+  text-align: center;
+  line-height: 1.05;
+  letter-spacing: 0.02em;
+}
+
+.contact-heading-line {
+  display: block;
+}
+
+.contact-heading-line:last-child {
+  margin-top: 0;
+}
+
+.contact-form {
+  background: rgba(44, 44, 44, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 16px;
+  padding: 2.5rem;
+  min-height: 480px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.3);
+}
+
+.contact-form-title {
+  margin: 0 0 1.5rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.9);
+  text-align: center;
+}
+
+.contact-input,
+.contact-textarea {
+  width: 100%;
+  padding: 0.9rem 1.25rem;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+  font-family: inherit;
+  color: rgba(255, 255, 255, 0.9);
+  background: rgba(64, 64, 64, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  outline: none;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.contact-input::placeholder,
+.contact-textarea::placeholder {
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.contact-input:hover,
+.contact-textarea:hover {
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+.contact-input:focus,
+.contact-textarea:focus {
+  border-color: rgba(255, 255, 255, 0.2);
+  background: rgba(72, 72, 72, 0.9);
+}
+
+.contact-textarea {
+  resize: vertical;
+  min-height: 160px;
+  margin-bottom: 1.25rem;
+}
+
+.contact-btn {
+  width: 100%;
+  padding: 1rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  font-family: inherit;
+  color: #0a0a0a;
+  background: rgba(211, 211, 211, 0.95);
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.contact-btn:hover {
+  background: rgba(230, 230, 230, 0.95);
+  transform: translateY(-1px);
+}
+
+.contact-btn:active {
+  transform: translateY(0);
+}
